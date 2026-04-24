@@ -1,0 +1,26 @@
+.container {
+    display: flex;
+    background-color: cadetblue;
+    flex-direction: row; /* row, column, row-reverse, column-reverse*/
+    flex-wrap: nowrap;/* nowrap, wrap, wrap-reverse */
+    justify-content: flex-start;/* flex-start, flex-end, center, space-between,space-around, space-evenly */
+ align-items: center;
+    /*
+    flex-start
+    flex-end
+    center
+    stretch
+    baseline
+     */
+    gap: 10px;
+    row-gap: 10px;
+    column-gap: 10px;
+}
+.item {
+    width: 100px;
+    height: 50px;
+    margin: 100px;
+    border: 5px solid black;
+    padding: 10px;
+    background-color: darkslategrey;
+}
